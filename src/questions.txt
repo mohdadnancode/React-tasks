@@ -1,0 +1,15 @@
+. Stopwatch/Timer
+* Implement a stopwatch that can start, stop, and reset the time.
+* Add a countdown timer where users can set a specific time and start a countdown.
+* Use setInterval and clearInterval for time management.
+
+Shopping Cart
+* Build a mini shopping cart where users can add and remove items.
+* Display the total price and the quantity of each item in the cart.
+* Handle cases where an item is added multiple times, increasing the quantity.
+
+Login/Registration Form 
+* Create a simple form with fields like email, password, and username.
+* Validate the form fields (e.g., email format, minimum password length).
+* Display error messages if validation fails.
+* On submission, store the data locally or simulate an API call.
